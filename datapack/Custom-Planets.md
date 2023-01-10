@@ -41,7 +41,7 @@ In your planet json file, paste this:
 - `galaxy` the id of the galaxy the planet will be in.
 - `solar_system` the id of the solar system the planet will be in.
 - `world` the id of the planet. If it's a dimension from another mod, you can use the id of that dimension too. For
-  example `twilightforest/twilight_forest`
+  example `twilightforest:twilight_forest`
 - `orbit_world` the id of the orbit dimension.
 - `rocket_tier` the tier of rocket required to go to the planet.
 - `gravity` the gravity of the planet.

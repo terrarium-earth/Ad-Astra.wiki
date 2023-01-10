@@ -51,11 +51,10 @@ called `my_dimension_orbit.json`
 }
 ```
 
-You can find the values for Ad Astra's
-dimension
-types [here](https://github.com/terrarium-earth/Ad-Astra/tree/1.19/common/src/main/resources/data/ad_astra/dimension_type)
-
 This will create a void dimension that will teleport you to the planet when you fall into the void.
 
 This tutorial will not go into how to make a custom planet dimension as it requires knowledge of worldgen. However you
 can copy the dimension and dimension type of one of the planets.
+
+You can find the values for Ad Astra's dimension
+types [here](https://github.com/terrarium-earth/Ad-Astra/tree/1.19/common/src/main/resources/data/ad_astra/dimension_type)
