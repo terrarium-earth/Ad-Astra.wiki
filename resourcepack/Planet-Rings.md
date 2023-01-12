@@ -1,6 +1,6 @@
 You can create your own planet rings to display in the planet selection screen.
 
-To do this, create a folder inside `assets/my_id/` called `planet_rings`
+To do this, create a folder inside `assets/my_id/planet_resources/` called `planet_rings`
 Then, create a json file with the name of your planet
 
 Paste this into your json file

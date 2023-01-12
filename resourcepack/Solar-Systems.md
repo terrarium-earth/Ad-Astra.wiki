@@ -1,7 +1,7 @@
 Ad Astra! currently has two solar systems, Solar System and Proxima Centauri, however, you can create a new solar system
 in the planet selection screen.
 
-To do this, create a folder inside `assets/my_id/` called `solar_systems`
+To do this, create a folder inside `assets/my_id/planet_resources/` called `solar_systems`
 Then, create a json file with the name of your solar system
 
 Paste this into your json file

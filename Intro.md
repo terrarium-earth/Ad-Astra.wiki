@@ -1,5 +1,5 @@
 Ad Astra allows you to add custom planets through a datapack and resource pack. The datapack contains all the logical
-information, such as the dimension and planet information such as gravity and oxygen. While the resource pack contains all the
+information, such as the dimension and planet information like gravity and oxygen. The resource pack contains all the
 visuals such as planet sky rendering and the display in the planet selection screen. You'll need both if you want a
 fully-functioning addon.
 

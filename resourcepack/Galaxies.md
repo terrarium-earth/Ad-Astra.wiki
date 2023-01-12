@@ -1,6 +1,6 @@
 Ad Astra! currently only has one galazy, the Milky Way, however, you can add more.
 
-To do this, create a folder inside `assets/my_id/` called `galaxy`
+To do this, create a folder inside `assets/my_id/planet_resources/` called `galaxy`
 Then, create a json file with the name of your galaxy
 
 Paste this into your json file
